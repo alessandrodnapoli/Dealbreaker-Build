@@ -1,0 +1,6 @@
+{
+  "name": "Dealbreaker",
+  "description": "Educational commercial credit analysis simulator for undergraduate business and finance students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
