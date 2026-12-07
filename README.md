@@ -1,4 +1,4 @@
-Dealbreaker – Build Implementation
+**Dealbreaker – Build Implementation**
 
 Dealbreaker is an AI-powered commercial credit analysis simulator designed for undergraduate business and finance students.
 
